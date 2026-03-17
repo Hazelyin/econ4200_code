@@ -1,0 +1,35 @@
+ROBUSTNESS CHECK - EMPLOYMENT (BASELINE)
+============================================================
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:             employment   R-squared:                        0.0809
+Estimator:                   PanelOLS   R-squared (Between):              0.0169
+No. Observations:                1520   R-squared (Within):              -0.1129
+Date:                Wed, Mar 11 2026   R-squared (Overall):              0.0161
+Time:                        17:39:03   Log-likelihood                   -9644.5
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      63.255
+Entities:                          37   P-value                           0.0000
+Avg Obs:                       41.081   Distribution:                  F(2,1438)
+Min Obs:                       41.000                                           
+Max Obs:                       44.000   F-statistic (robust):             5.4805
+                                        P-value                           0.0043
+Time periods:                      44   Distribution:                  F(2,1438)
+Avg Obs:                       34.545                                           
+Min Obs:                       1.0000                                           
+Max Obs:                       37.000                                           
+                                                                                
+                               Parameter Estimates                                
+==================================================================================
+                Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+----------------------------------------------------------------------------------
+const              1511.8     11.826     127.84     0.0000      1488.6      1535.0
+tradable_post     -151.74     46.196    -3.2847     0.0010     -242.36     -61.120
+tradable_covid    -19.668     36.596    -0.5374     0.5911     -91.455      52.119
+==================================================================================
+
+F-test for Poolability: 3357.6
+P-value: 0.0000
+Distribution: F(79,1438)
+
+Included effects: Entity, Time

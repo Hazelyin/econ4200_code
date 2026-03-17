@@ -1,0 +1,35 @@
+BASELINE DID MODEL (H1)
+============================================================
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                    rva   R-squared:                        0.1183
+Estimator:                   PanelOLS   R-squared (Between):              0.0398
+No. Observations:                2904   R-squared (Within):              -0.1724
+Date:                Tue, Mar 10 2026   R-squared (Overall):              0.0288
+Time:                        15:33:09   Log-likelihood                 -1.59e+04
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      187.35
+Entities:                          66   P-value                           0.0000
+Avg Obs:                       44.000   Distribution:                  F(2,2793)
+Min Obs:                       44.000                                           
+Max Obs:                       44.000   F-statistic (robust):             14.215
+                                        P-value                           0.0000
+Time periods:                      44   Distribution:                  F(2,2793)
+Avg Obs:                       66.000                                           
+Min Obs:                       66.000                                           
+Max Obs:                       66.000                                           
+                                                                                
+                               Parameter Estimates                                
+==================================================================================
+                Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+----------------------------------------------------------------------------------
+const              295.46     3.0401     97.189     0.0000      289.50      301.42
+tradable_post     -48.552     9.1831    -5.2871     0.0000     -66.558     -30.545
+tradable_covid    -47.993     12.703    -3.7779     0.0002     -72.902     -23.084
+==================================================================================
+
+F-test for Poolability: 826.85
+P-value: 0.0000
+Distribution: F(108,2793)
+
+Included effects: Entity, Time

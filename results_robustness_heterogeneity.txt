@@ -1,0 +1,37 @@
+ROBUSTNESS CHECK - EMPLOYMENT (HETEROGENEITY)
+============================================================
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:             employment   R-squared:                        0.0455
+Estimator:                   PanelOLS   R-squared (Between):              0.0091
+No. Observations:                1520   R-squared (Within):              -0.0567
+Date:                Wed, Mar 11 2026   R-squared (Overall):              0.0087
+Time:                        17:39:03   Log-likelihood                   -9673.2
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      17.101
+Entities:                          37   P-value                           0.0000
+Avg Obs:                       41.081   Distribution:                  F(4,1436)
+Min Obs:                       41.000                                           
+Max Obs:                       44.000   F-statistic (robust):             3.2016
+                                        P-value                           0.0125
+Time periods:                      44   Distribution:                  F(4,1436)
+Avg Obs:                       34.545                                           
+Min Obs:                       1.0000                                           
+Max Obs:                       37.000                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+const            1498.4     7.7730     192.77     0.0000      1483.1      1513.6
+high_post       -115.13     41.222    -2.7929     0.0053     -195.99     -34.267
+medium_post     -122.62     41.150    -2.9797     0.0029     -203.34     -41.896
+high_covid      -30.039     33.221    -0.9042     0.3660     -95.206      35.128
+medium_covid    -6.4967     30.539    -0.2127     0.8316     -66.403      53.409
+================================================================================
+
+F-test for Poolability: 3310.2
+P-value: 0.0000
+Distribution: F(79,1436)
+
+Included effects: Entity, Time

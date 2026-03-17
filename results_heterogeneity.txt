@@ -1,0 +1,37 @@
+HETEROGENEITY DID MODEL (H2)
+============================================================
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                    rva   R-squared:                        0.0755
+Estimator:                   PanelOLS   R-squared (Between):              0.0250
+No. Observations:                2904   R-squared (Within):              -0.0957
+Date:                Tue, Mar 10 2026   R-squared (Overall):              0.0187
+Time:                        15:33:09   Log-likelihood                -1.597e+04
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      57.011
+Entities:                          66   P-value                           0.0000
+Avg Obs:                       44.000   Distribution:                  F(4,2791)
+Min Obs:                       44.000                                           
+Max Obs:                       44.000   F-statistic (robust):             6.4475
+                                        P-value                           0.0000
+Time periods:                      44   Distribution:                  F(4,2791)
+Avg Obs:                       66.000                                           
+Min Obs:                       66.000                                           
+Max Obs:                       66.000                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+const            289.75     1.9816     146.22     0.0000      285.87      293.64
+high_post       -36.674     8.5746    -4.2770     0.0000     -53.487     -19.861
+medium_post     -38.884     9.1408    -4.2539     0.0000     -56.808     -20.961
+high_covid      -51.044     10.785    -4.7329     0.0000     -72.191     -29.897
+medium_covid    -45.928     13.201    -3.4791     0.0005     -71.813     -20.043
+================================================================================
+
+F-test for Poolability: 797.24
+P-value: 0.0000
+Distribution: F(108,2791)
+
+Included effects: Entity, Time
